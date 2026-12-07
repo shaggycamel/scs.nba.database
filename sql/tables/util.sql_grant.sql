@@ -112,6 +112,7 @@ VALUES
 ('kobe_public', 'mod', 'player_archetype_description_vw', 'view', 'SELECT'),
 ('kobe_public', 'mod', 'player_archetype_vw', 'view', 'SELECT'),
 ('kobe_public', 'mod', 'player_stat_forecast_vw', 'view', 'SELECT'),
+('kobe_public', 'mod', 'player_stat_simulation_vw', 'view', 'SELECT'),
 ('kobe_public', 'mod', 'team_archetype_summary_vw', 'view', 'SELECT'),
 ('kobe_public', 'mod', 'team_hierarchy_vw', 'view', 'SELECT');
 COMMIT;
