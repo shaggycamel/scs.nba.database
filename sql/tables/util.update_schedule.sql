@@ -103,6 +103,16 @@ WHERE NOT EXISTS (
       AND associated_function = 'scs.nba.mod.player_archetypes'
 );
 
+INSERT INTO util.update_schedule
+    (job_family, schema, table_name, associated_function, cadence, schema_sequence, function_sequence, pause)
+SELECT 'model', 'mod', 'player_stat_simulation', 'scs.nba.mod.player_stats', 'weekly', NULL, 3, FALSE
+WHERE NOT EXISTS (
+    SELECT 1 FROM util.update_schedule
+    WHERE job_family = 'model'
+      AND table_name = 'player_stat_simulation'
+      AND cadence = 'weekly'
+);
+
 DROP TABLE util.update_schedule_old;
 COMMIT;
 
