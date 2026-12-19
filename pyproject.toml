@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "bcrypt>=5.1.0",
     "polars>=1.44.1",
     "scs-hub",
 ]
